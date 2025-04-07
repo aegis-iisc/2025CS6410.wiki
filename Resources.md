@@ -1,4 +1,4 @@
-##Textbook(s)
+## Textbook(s)
 ### Formal Logic
 *  [BM] The Calculus of Computation: Decision Procedures with  Applications to Verification. Aaron R Bradley and Zohar Manna
 *  [SAT] Handbook of Satisfiability. Biere, Armin.  2009.
