@@ -9,7 +9,6 @@
 |   5     | Equality and Uninterpreted Functions [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_5.pdf)   |     |
 |   6     | Decision Procedure for FOL [slides-1](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_6_1.pdf), [slides-2](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_6_2.pdf)   |  |
 |   D1     | Modeling Systems using SMT (CVC and Z3) [code](https://github.com/aegis-iisc/2025CS6410/tree/main/Code/smt)   | Coding Demo|
-
 |         |     Module II, Modle Checking |  |
 |   7     | Introduction to Model Checking, Modeling Systems [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_7_Model_Checking.pdf)   | |
 |   8     | Transition Systems, Modeling Concurrent Systems [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_8_Transition_Systems.pdf)   | |
