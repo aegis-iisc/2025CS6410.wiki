@@ -8,12 +8,12 @@
 |   4     | First-Order Logic and Theories [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_4.pdf)   |  |
 |   5     | Equality and Uninterpreted Functions [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_5.pdf)   |     |
 |   6     | Decision Procedure for FOL [slides-1](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_6_1.pdf), [slides-2](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_6_2.pdf)   |  |
-|   D1     | Modeling Systems using SMT (CVC and Z3) [code](https://github.com/aegis-iisc/2025CS6410/tree/main/Code/smt)   | Coding Demo|
+|   D1     | Modeling Systems using SMT (CVC and Z3) [code](https://github.com/aegis-iisc/2025CS6410/tree/main/Code/smt)   | Z3 and CVC5 Demo|
 |         |     **Module II, Model Checking** |  |
 |   7     | Introduction to Model Checking, Modeling Systems [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_7_Model_Checking.pdf)   | |
 |   8     | Transition Systems, Modeling Concurrent Systems [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_8_Transition_Systems.pdf)   | |
 |   9     | Modeling Channels [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_8_and_9_Modeling_channels.pdf)   | |
-|   D2     | Modeling Systems using SPIN Model Checker (SPIN) [code](https://github.com/aegis-iisc/2025CS6410/tree/main/Code/spin)   | Coding Demo|
+|   D2     | Modeling Systems using SPIN Model Checker (SPIN) [code](https://github.com/aegis-iisc/2025CS6410/tree/main/Code/spin)   | SPIN Demo|
 |   10, 11     | Linear Time Properties [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_10_11_LT_Properties.pdf)   | |
 |   12, 13     | Safety Properties and Regular Safety Properties [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_12_13_Regular_safety.pdf)   | |
 |   14     | LTL [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_14_LTL.pdf)   | |
