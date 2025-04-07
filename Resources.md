@@ -1,4 +1,4 @@
-##Texbook(s)
+##Textbook(s)
 ### Formal Logic
 *  [BM] The Calculus of Computation: Decision Procedures with  Applications to Verification. Aaron R Bradley and Zohar Manna
 *  [SAT] Handbook of Satisfiability. Biere, Armin.  2009.
@@ -10,3 +10,6 @@
 * [NN] Nielson, Flemming, Hanne Riis Nielson, and Chris Hankin.
 Principles of Program Analysis. 1st ed. 1999.
 * [CC] Cousot, Patrick. Principles of Abstract Interpretation. 2nd ed. 2021.
+
+## Other Resources
+IISc CSA's Program Analysis and Verification (https://www.csa.iisc.ac.in/~raghavan/pav2024/) course has some good resources for Module III
