@@ -19,6 +19,6 @@
 |   14     | LTL [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_14_LTL.pdf)   | |
 |    15     | LTL and CTL [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_15.pdf) ||  
 |         |     **Module III, Abstract Interpretation and Type Systems** |  |
-|    16     | Abstract Interpretation Introduction [slides] (https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_16) ||  
+|    16     | Abstract Interpretation Introduction [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_16) ||  
 
 
