@@ -17,7 +17,7 @@
 |   10, 11     | Linear Time Properties [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_10_11_LT_Properties.pdf)   | |
 |   12, 13     | Safety Properties and Regular Safety Properties [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_12_13_Regular_safety.pdf)   | |
 |   14     | LTL [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_14_LTL.pdf)   | |
-|    15     | LTL and CTL [slides] (https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_15.pdf) ||  
+|    15     | LTL and CTL [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_15.pdf) ||  
 |         |     **Module III, Abstract Interpretation and Type Systems** |  |
 |    16     | Abstract Interpretation Introduction [slides] (https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_16) ||  
 
