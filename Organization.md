@@ -4,9 +4,9 @@
 ## Logistics
 * Lecture:
  >  When: Slot R, Lectures 2* (1.5 hrs) a week (Tuesdays and Fridays). 
- >  Where: C-LH5 
- >  Course Website: Please register on Google Classroom link.
- >  
+ >  Where: C-LH5 \
+ >  Online Channel: Please register on Google Classroom link.
+ 
 * Office Hours:
  > After the class OR with appointment a day before.
 
