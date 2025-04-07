@@ -1,5 +1,5 @@
 ----------------------------------
-| SN        | Topic   | Additional |
+| SN        | Topics   | Remarks |
 | --------  | ------- | -----------           |
 |           |     Module I, Formal Logic and Decision Procedures |  |
 |   1       | Introcution and Overview [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_1.pdf)    |            |
