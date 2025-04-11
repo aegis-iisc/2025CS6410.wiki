@@ -22,5 +22,6 @@
 |    16     | Abstract Interpretation Introduction [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_16.pdf) ||  
 |    17     | Abstract Interpretation Correctness (src. [IISc PAV](https://www.csa.iisc.ac.in/~raghavan/pav2022/)) [slides](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/Lecture_17.pdf) || 
 |    18     | Pointer Analysis and Inter-procedural Analysis (src. [IISc PAV](https://www.csa.iisc.ac.in/~raghavan/pav2022/)) [slides1](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/ptr-analysis-1.pptx), [slides2](https://github.com/aegis-iisc/2025CS6410/blob/main/Lectures/ptr-analysis-2.pptx) and [slides3](https://www.csa.iisc.ac.in/~deepakd/pav-2022/interprocedural-call-strings.pdf) || 
+|    19     | Soot: Java Program Analysis Tool [Tutorial](https://github.com/noidsirius/SootTutorial/) |Soot Demo| 
 
 
