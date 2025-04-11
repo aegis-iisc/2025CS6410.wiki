@@ -13,3 +13,6 @@ Principles of Program Analysis. 1st ed. 1999.
 
 ## Other Resources
 IISc CSA's Program Analysis and Verification (https://www.csa.iisc.ac.in/~raghavan/pav2024/) course has some good resources for Module III
+
+## Soot Tutorial
+https://github.com/noidsirius/SootTutorial/tree/master?tab=readme-ov-file
